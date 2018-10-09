@@ -9,4 +9,4 @@ LiveDisplay is an application that lets the users control Notifications in a sim
 * Add shortcuts to easy access from the lockscreen(e.g. Open Camera, Open the phone, or some app you want to have it right there)
 * Personalize the lockscreen, wallpaper, which icons to see, which information to see on it, etc.
 
-### Do you want to contribute? Fantastic! see the Contributing.md file to get started.
+### Do you want to contribute? Fantastic! see the [Contributing.md](https://www.github.com/CarlosACepeda/LiveDisplay/Contributing.md) file to get started.
