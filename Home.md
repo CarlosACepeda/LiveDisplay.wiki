@@ -10,4 +10,4 @@ LiveDisplay is an application that lets the users control Notifications in a sim
  on the lockscreen along with music controls and other goodies such as shortcuts to anything you want.
 * etc.
 
-###Do you want to contribute? Fantastic! see the Contributing.md file to get started.
+### Do you want to contribute? Fantastic! see the Contributing.md file to get started.
